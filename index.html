@@ -260,11 +260,11 @@ h1 { animation: fadeUp 0.6s ease both 0.2s; }
         </div>
       </div>
       <form action="https://formspree.io/f/xgonrnwp" method="POST">
-        <input type="text" placeholder="Your name" required>
-        <input type="email" placeholder="Email address" required>
-        <input type="tel" placeholder="Phone (optional)">
-        <select><option value="" disabled selected>I am a...</option><option>Farmer / Row crop grower</option><option>Soil blender / Mix manufacturer</option><option>Sod producer</option><option>Landscape contractor</option><option>Remediation / Environmental</option><option>Other</option></select>
-        <textarea placeholder="Tell us about your operation and what you're trying to improve."></textarea>
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="Email address" required>
+        <input type="tel" name="phone" placeholder="Phone (optional)">
+        <select name="type"><option value="" disabled selected>I am a...</option><option>Farmer / Row crop grower</option><option>Soil blender / Mix manufacturer</option><option>Sod producer</option><option>Landscape contractor</option><option>Remediation / Environmental</option><option>Other</option></select>
+        <textarea name="message" placeholder="Tell us about your operation and what you're trying to improve."></textarea>
         <button type="submit">Send message</button>
       </form>
     </div>
