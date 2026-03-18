@@ -26,7 +26,7 @@ nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; height: var(--na
 .nav-cta { font-size: 13px; font-weight: 600; background: var(--green); color: #fff; border: none; padding: 9px 20px; border-radius: 6px; cursor: pointer; text-decoration: none; transition: background 0.2s; }
 .nav-cta:hover { background: var(--green-lt); }
 
-#hero { min-height: 100vh; background: var(--dark); display: flex; align-items: center; padding: calc(var(--nav-h) + 80px) 48px 100px; position: relative; overflow: hidden; }
+#hero { min-height: 100vh; background: linear-gradient(rgba(20,26,16,0.62), rgba(20,26,16,0.72)), url(hero-bg.jpg) center center / cover no-repeat; display: flex; align-items: center; padding: calc(var(--nav-h) + 80px) 48px 100px; position: relative; overflow: hidden; }
 .hero-glow { position: absolute; right: 0; top: 0; bottom: 0; width: 55%; background: radial-gradient(ellipse at 80% 50%, rgba(78,138,56,0.14) 0%, transparent 65%); pointer-events: none; }
 .hero-content { position: relative; max-width: 640px; }
 .hero-tag { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(150,195,100,0.75); margin-bottom: 24px; }
@@ -149,7 +149,7 @@ h1 { animation: fadeUp 0.6s ease both 0.2s; }
 </nav>
 
 <section id="hero">
-  <div class="hero-glow"></div>
+  
   <div class="hero-content">
     <p class="hero-tag">High-Performance Biochar</p>
     <h1>Better soil.<br><em>Better returns.</em></h1>
@@ -256,7 +256,7 @@ h1 { animation: fadeUp 0.6s ease both 0.2s; }
         <div class="contact-detail">
           <div class="contact-line"><span class="icon">📍</span>99 Pulpit Hill Road, Amherst MA 01002</div>
           <div class="contact-line"><span class="icon">📞</span>413-531-6884</div>
-          <div class="contact-line"><span class="icon">✉️</span>info@nextchar.com</div>
+          <div class="contact-line"><span class="icon">✉️</span><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="0f666169604f616a777b6c676e7d216c6062">[email&#160;protected]</a></div>
         </div>
       </div>
       <form onsubmit="handleSubmit(event)">
@@ -277,18 +277,9 @@ h1 { animation: fadeUp 0.6s ease both 0.2s; }
   <p>© 2026 NextChar. All rights reserved.</p>
 </footer>
 
-<script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
 function handleSubmit(e) {
   e.preventDefault();
   const btn = e.target.querySelector('button');
   btn.textContent = "Sent — we'll be in touch";
   btn.style.background = '#2e5220';
-  btn.disabled = true;
-  e.target.reset();
-}
-window.addEventListener('scroll', () => {
-  document.querySelector('nav').style.boxShadow = window.scrollY > 10 ? '0 1px 16px rgba(0,0,0,0.1)' : 'none';
-});
-</script>
-</body>
-</html>
